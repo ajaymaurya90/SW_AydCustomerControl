@@ -1,0 +1,27 @@
+{
+    "name": "ayd-customer-control/ayd-customer-control",
+    "description": "ayd-customer-control/ayd-customer-control",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "shopware/core": "~6.6.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "AydCustomerControl\\AydCustomerControl",
+        "label": {
+            "de-DE": "Ayd Customer Control",
+            "en-GB": "Ayd Customer Control"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "AydCustomerControl\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AydCustomerControl\\Tests\\": "tests/"
+        }
+    }
+}

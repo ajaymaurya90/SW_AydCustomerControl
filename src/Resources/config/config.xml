@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+
+    <card>
+        <title>AYD Customer Access Control</title>
+        <title lang="de-DE">AYD-Kundenzugangskontrolle</title>
+
+        <input-field type="checkbox">
+            <name>businessCustomer</name>
+            <label>Business customer's registration requires admin approval</label>
+            <label lang="de-DE">Die Registrierung von Geschäftskunden erfordert die Genehmigung durch den Administrator.</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+        <input-field type="checkbox">
+            <name>privateCustomer</name>
+            <label>Private customer's registration requires admin approval</label>
+            <label lang="de-DE">Die Registrierung von Privatkunden erfordert die Genehmigung durch den Administrator.</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <component name="sw-entity-single-select">
+            <name>customerGroup</name>
+            <entity>customer_group</entity>
+            <label>Assign customer groups </label>
+            <label lang="de-DE">Zu kontrollierende Geschäftskundengruppen.</label>
+            <helpText>Select the customer group to map customers whose registration needs approval.</helpText>
+            <helpText lang="de-DE">Wählen Sie die Kundengruppe aus, um Kunden zuzuordnen, deren Registrierung genehmigt werden muss.</helpText>
+        </component>
+
+        <input-field type="checkbox">
+            <name>regPendingEmail</name>
+            <label>Send registration pending email.</label>
+            <label lang="de-DE">E-Mail zur ausstehenden Registrierung senden.</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <input-field type="checkbox">
+            <name>regApprovedEmail</name>
+            <label>Send registration approval email.</label>
+            <label lang="de-DE">E-Mail zur Registrierungsbestätigung senden.</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <input-field type="checkbox">
+            <name>regRejectedEmail</name>
+            <label>Send registration rejected email.</label>
+            <label lang="de-DE">E-Mail wegen abgelehnter Registrierung senden.</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+    </card>
+
+</config>
